@@ -17,3 +17,7 @@ Source chart: https://aeronav.faa.gov/d-tpp/2610/00110IL7L.PDF
 The source repository records the original FAA PDF and its checksum. The redistribution basis is the US federal-government-work public-domain rule; see the [Library of Congress guidance](https://www.loc.gov/duplicationservices/copyright/). This is the US public-domain basis, not a separate worldwide rights determination.
 
 The aircraft pictogram incorporated in app screenshots is adapted from **gfkDSGN**, “Plane, Cessna, Icon / Top view airplane icon illustration” (19 November 2016), [Pixabay source](https://pixabay.com/vectors/plane-cessna-icon-pilot-typ-172-1828996/), used under the [Pixabay Content License](https://pixabay.com/service/license-summary/). It is shown as part of the app interface, not distributed as standalone stock artwork.
+
+## Google Play badge
+
+`assets/google-play-badge.png` is the unmodified English download badge from https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png. Google Play and the Google Play logo are trademarks of Google LLC.

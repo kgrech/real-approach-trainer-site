@@ -42,7 +42,7 @@ For a future domain migration, arrange permanent HTTP redirects from the old hos
 
 All three pages share the app's charcoal surfaces, amber accents, HSI icon, typography, navigation and footer. The landing page uses genuine app artwork and screenshots, responsive WebP images, and only FAA approach plates. See [asset credits](ASSETS.md) and [source mappings](assets/sources.json). Below-the-fold screenshots are lazy-loaded; all image dimensions are specified. Full-size screenshots are normalized for EXIF orientation before resizing.
 
-Visible text is platform agnostic. Availability is “Coming soon”; no production or public beta link is claimed. Add a verified public store or beta URL only when available, distinguishing a free beta from the planned paid app. The buy-once wording promises no recurring fee to keep using the purchased app, not perpetual updates or support.
+Android is publicly available through the Google Play badges in the hero and availability sections. The adjacent App Store notice is informational: iPhone and iPad availability is coming soon, with no download link until published. The buy-once wording promises no recurring fee to keep using the purchased app, not perpetual updates or support.
 
 ## Verification
 
