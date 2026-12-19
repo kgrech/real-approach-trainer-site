@@ -972,3 +972,50 @@ h2 {
 .app-store-badge img { display:block; width:auto; height:52px; }
 .final-cta .store-badges { justify-content:center; }
 @media(max-width:440px) { .store-badges { gap:4px; } .play-badge { flex-basis:166px; } .play-badge img { width:166px; } .app-store-badge img { height:44px; } }
+
+#analytics-settings {
+  background:none;
+  border:0;
+  color:var(--amber);
+  font:inherit;
+  font-size:.82rem;
+  text-decoration:underline;
+  text-underline-offset:.25em;
+  padding:10px 0;
+  cursor:pointer
+}
+
+.analytics-choice:not([hidden]) {
+  position:sticky;
+  z-index:9;
+  bottom:12px;
+  margin:12px auto;
+  width:min(760px,calc(100% - 24px));
+  max-height:60vh;
+  overflow:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  background:var(--panel);
+  border:1px solid #62676a;
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 6px 28px #0008
+}
+
+.analytics-choice p {
+  font-size:.85rem;
+  line-height:1.45;
+  margin:0;
+  color:var(--text)
+}
+
+.analytics-choice button {
+  cursor:pointer;
+  justify-content:center
+}
+
+@media(max-width:650px) {
+  .analytics-choice:not([hidden]) { flex-wrap:wrap; }
+  .analytics-choice button { flex:1; }
+}

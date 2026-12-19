@@ -1,6 +1,6 @@
 # Real Approach Trainer website
 
-Permanent product website, privacy policy and support information for Real Approach Trainer. Plain HTML and CSS, with no framework, dependencies, build step, JavaScript, analytics, forms or cookies.
+Permanent product website, privacy policy and support information for Real Approach Trainer. Plain HTML and CSS with a deferred script for optional website analytics. The site needs no build step. Visitors can allow or decline Google Analytics and change their choice from the footer. Keep the Search Console verification file in the published root.
 
 ## Public pages
 
