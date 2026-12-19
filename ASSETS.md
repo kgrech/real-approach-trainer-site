@@ -21,3 +21,7 @@ The aircraft pictogram incorporated in app screenshots is adapted from **gfkDSGN
 ## Google Play badge
 
 `assets/google-play-badge.png` is the unmodified English download badge from https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png. Google Play and the Google Play logo are trademarks of Google LLC.
+
+## App Store badge
+
+The English download badge in `assets/app-store-badge.svg` is supplied by [Apple Marketing Tools](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us).

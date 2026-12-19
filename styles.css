@@ -965,13 +965,10 @@ h2 {
   .hero:after { background:linear-gradient(180deg,#101416 0%,#101416 43%,#10141633 66%,#101416 100%); }
 }
 
-/* Store availability: the Apple notice is informational, not a download link. */
+/* Store download badges */
 .store-badges { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:16px 0; }
 .play-badge { display:block; flex:0 0 200px; border-radius:8px; }
 .play-badge img { display:block; width:200px; height:auto; }
-.apple-coming-soon { box-sizing:border-box; width:172px; min-height:50px; border:1px solid #787b7c; border-radius:8px; background:#101416; color:#f5f1e7; padding:7px 14px; text-align:left; line-height:1.2; }
-.apple-coming-soon span,.apple-coming-soon small { display:block; font-size:10px; }
-.apple-coming-soon strong { display:block; font-size:22px; font-weight:600; }
-.apple-coming-soon small { color:#c5c3bc; margin-top:2px; }
+.app-store-badge img { display:block; width:auto; height:52px; }
 .final-cta .store-badges { justify-content:center; }
-@media(max-width:440px) { .store-badges { gap:4px; } .play-badge { flex-basis:166px; } .play-badge img { width:166px; } .apple-coming-soon { width:140px; min-height:44px; padding:5px 10px; } .apple-coming-soon strong { font-size:19px; } }
+@media(max-width:440px) { .store-badges { gap:4px; } .play-badge { flex-basis:166px; } .play-badge img { width:166px; } .app-store-badge img { height:44px; } }
