@@ -6,7 +6,7 @@
   panel.className = 'analytics-choice';
   panel.setAttribute('aria-label', 'Analytics cookies');
   panel.innerHTML = `
-    <p>May we use Google Analytics cookies to see how visitors find this site and which app store links they use? <a href="/privacy/#website">Privacy details</a></p>
+    <p>We may use Google Analytics cookies to see how visitors find the site. <a href="/privacy/#website">Privacy details</a></p>
     <button type="button" class="button secondary" value="deny">Decline</button>
     <button type="button" class="button secondary" value="allow">Allow</button>`;
   document.body.append(panel);
